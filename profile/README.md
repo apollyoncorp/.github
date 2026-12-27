@@ -11,11 +11,11 @@ Apollyon Corporation makes free, open-source tools, APIs and sandboxes, for peop
 ## What it is
 
 Apollyon is the parent brand for free tools, APIs, sandboxes, test sites for third parties and services. Every tool
-lives in its own public repository here, with its license, and stays free to use.
+lives in a public repository here, with its license, and stays free to use.
 
 ## How it works
 
-- **One tool, one repository.** Each repository has its own README, license and issues page.
+- **One project, one repository.** Each repository has its own README, license and issues page.
 - **Free, with no paid tier.** The project is funded by donations only. If a tool saves you time, you can
   [support the work](https://donate.stripe.com/dRmfZhdkv9CD1O30Tm2wU00).
 - **Readable by people and by AI.** The site publishes [`llms.txt`](https://apollyoncorp.com/llms.txt) and
@@ -30,7 +30,9 @@ study and build on.
 
 | Tool | What it does | Status |
 |---|---|---|
-| **Sigil** | A drawing board for sketches, diagrams and wireframes, in the browser. | Coming soon |
+| **[Vigia](https://vigia.apollyoncorp.com)** | A map of fires, earthquakes and weather warnings in Brazil, with an open API and an MCP server. The site is in Portuguese. | Live |
+| **[Vazou](https://vigia.apollyoncorp.com/vazou)** | Checks if your email or a password appeared in a known data breach. The site is in Portuguese. Part of the [Vigia repository](https://github.com/apollyoncorp/vigia#vazou). | Live |
+| **[Sigil](https://sigil.apollyoncorp.com)** | A drawing board for sketches, diagrams and wireframes, in the browser. | Live |
 
 New tools are listed here and on [apollyoncorp.com](https://apollyoncorp.com) as they are released.
 
